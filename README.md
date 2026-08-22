@@ -1,39 +1,195 @@
 <h1 align="center">Hi 👋, I'm Gaurav Sharma</h1>
-<h3 align="center">A passionate B.Tech CSE Student | DevOps Enthusiast | Java Full Stack Learner | Open Source Contributor from India</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gauravcodes98&label=Profile%20views&color=0e75b6&style=flat" alt="gauravcodes98" /> </p>
+<h3 align="center">
+B.Tech CSE Student • Aspiring DevOps Engineer • Cloud & AWS Learner
+</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gauravcodes98" alt="gauravcodes98" /></a> </p>
-
-- 🔭 I’m currently working on **DevOps Projects, CI/CD Pipelines and Cloud Deployments**
-
-- 🌱 I’m currently learning **Kubernetes, Terraform, AWS, Prometheus, Grafana, Java Spring Boot**
-
-- 👯 I’m looking to collaborate on **Open Source DevOps and Cloud Projects**
-
-- 🤝 I’m looking for help with **Advanced Kubernetes, Terraform and Production DevOps Practices**
-
-- 👨‍💻 All of my projects are available at [https://gauravprotofolio.netlify.app/](https://gauravprotofolio.netlify.app/)
-
-- 📝 I regularly write articles on [https://buildwithgaurav.hashnode.dev/](https://buildwithgaurav.hashnode.dev/)
-
-- 💬 Ask me about **Linux, Git, Docker, CI/CD, AWS, Kubernetes, Java, GitHub**
-
-- 📫 How to reach me **gauravsharma983941@gmail.com**
-
-- ⚡ Fun fact **I enjoy automating repetitive tasks and learning new DevOps tools every day.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/gaurav-sharma-9538b92b8" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/gaurav-sharma-9538b92b8" height="30" width="40" /></a>
-<a href="https://hashnode.com/https://buildwithgaurav.hashnode.dev/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hashnode.svg" alt="https://buildwithgaurav.hashnode.dev/" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/gauravcodes98">
+    <img src="https://img.shields.io/github/followers/gauravcodes98?label=Followers&style=flat" alt="GitHub Followers"/>
+  </a>
+  <a href="https://github.com/gauravcodes98">
+    <img src="https://img.shields.io/github/stars/gauravcodes98?label=Stars&style=flat" alt="GitHub Stars"/>
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=gauravcodes98&show_icons=true&locale=en&layout=compact" alt="gauravcodes98" /></p>
+## 👨‍💻 About Me
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=gauravcodes98&show_icons=true&locale=en" alt="gauravcodes98" /></p>
+I'm a **B.Tech CSE student from India** focused on building practical skills in **DevOps, Cloud Computing, AWS and Backend Development**.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gauravcodes98&" alt="gauravcodes98" /></p>
+I enjoy learning by building, experimenting with cloud infrastructure, automating workflows and documenting what I learn.
+
+* 🔭 Currently building **DevOps, CI/CD & Cloud projects**
+* ☁️ Currently learning **AWS & Cloud Infrastructure**
+* 🚀 Building my **AWS Learning Journey — Day 01/90**
+* ⚙️ Practicing **Linux, Git, Docker, Jenkins, Kubernetes & Terraform**
+* ☕ Learning **Java & Spring Boot**
+* 📈 Interested in **Cloud Engineering, DevOps & AI-powered infrastructure**
+* 🤝 Open to collaborating on **DevOps, Cloud & Open Source projects**
+
+---
+
+## 🎯 Current Focus
+
+```text
+Cloud & DevOps
+     ↓
+AWS
+     ↓
+Linux + Networking
+     ↓
+Docker + Kubernetes
+     ↓
+CI/CD
+     ↓
+Terraform + Infrastructure as Code
+     ↓
+Monitoring & Observability
+     ↓
+Production-ready DevOps
+```
+
+---
+
+## ☁️ AWS Learning Journey
+
+I'm documenting my AWS learning journey publicly and building my knowledge step by step.
+
+### 🚀 AWS Learning Journey
+
+**Day 01/90 — AWS Fundamentals & Essentials ✅**
+
+Topics covered so far:
+
+* Cloud Computing Fundamentals
+* AWS Fundamentals
+* AWS Global Infrastructure
+* Regions & Availability Zones
+* AWS Services
+* AWS Management Console
+* Cloud & DevOps fundamentals
+
+👉 **Repository:**
+[![AWS Learning Journey](https://img.shields.io/badge/AWS-Learning%20Journey-orange?logo=amazonaws\&logoColor=white)](https://github.com/gauravcodes98/AWS-LEARNING-JOURNEY)
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,jenkins,terraform,linux,git,github" />
+</p>
+
+### 📊 Monitoring & Automation
+
+<p>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,bash" />
+</p>
+
+### ☕ Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=java,spring,python,js,react,mysql" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### ☁️ AWS Learning Journey
+
+Daily documentation of my AWS learning, concepts and hands-on practice.
+
+**Focus:** AWS • Cloud Computing • Infrastructure • DevOps
+
+[View Repository →](https://github.com/gauravcodes98/AWS-LEARNING-JOURNEY)
+
+---
+
+### 🔄 CI/CD Projects
+
+Hands-on projects focused on automating application build, testing and deployment workflows.
+
+**Focus:** Git • GitLab • Jenkins • Docker • CI/CD
+
+---
+
+### ☸️ Kubernetes Practice
+
+Hands-on learning and experimentation with Kubernetes concepts, deployments and container orchestration.
+
+**Focus:** Kubernetes • Docker • YAML • Containers
+
+---
+
+## 📚 Currently Learning
+
+| Area               | Technologies          |
+| ------------------ | --------------------- |
+| ☁️ Cloud           | AWS                   |
+| 🐧 OS              | Linux                 |
+| 📦 Containers      | Docker                |
+| ☸️ Orchestration   | Kubernetes            |
+| 🔄 CI/CD           | Jenkins, GitLab CI/CD |
+| 🏗️ IaC            | Terraform             |
+| 📊 Monitoring      | Prometheus, Grafana   |
+| ☕ Backend          | Java, Spring Boot     |
+| 🌐 Version Control | Git, GitHub           |
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=gauravcodes98&show_icons=true&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravcodes98&layout=compact&hide_border=true" height="165"/>
+</p>
+
+---
+
+## 🧭 2026 Goals
+
+* [ ] Build strong AWS fundamentals
+* [ ] Complete AWS hands-on projects
+* [ ] Strengthen Docker & Kubernetes
+* [ ] Master CI/CD pipelines
+* [ ] Learn Terraform deeply
+* [ ] Build production-style DevOps projects
+* [ ] Improve system design fundamentals
+* [ ] Prepare for DevOps internships
+* [ ] Contribute to Open Source
+* [ ] Become internship/job ready as a DevOps Engineer
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gaurav-sharma-9538b92b8">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://buildwithgaurav.hashnode.dev/">
+    <img src="https://img.shields.io/badge/Hashnode-Blog-2962FF?logo=hashnode&logoColor=white" />
+  </a>
+  <a href="mailto:gauravsharma983941@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## ⚡ Beyond Code
+
+> I believe in learning by building, documenting the journey and improving every day.
+
+**Learn → Build → Automate → Document → Repeat 🔁**
+
+---
+
+<p align="center">
+  <b>🚀 Building my Cloud & DevOps journey one day at a time.</b>
+</p>
